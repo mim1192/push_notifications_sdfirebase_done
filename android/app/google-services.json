@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "180294267789",
+    "project_id": "sd-firebase-notifications",
+    "storage_bucket": "sd-firebase-notifications.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:180294267789:android:96c3dbf184da8aca15c3c4",
+        "android_client_info": {
+          "package_name": "com.crud.crud_operations"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCA5nBVI9VNYNzpBHVCW9AYVL1O_gA2Knk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:180294267789:android:9133e53e7f2f2d0b15c3c4",
+        "android_client_info": {
+          "package_name": "com.irfan.pushnotificationlatest"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCA5nBVI9VNYNzpBHVCW9AYVL1O_gA2Knk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
